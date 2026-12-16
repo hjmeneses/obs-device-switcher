@@ -1,0 +1,19 @@
+{
+  "display_name": "Device Switcher",
+  "id": "com.github.hjmeneses.device-switcher",
+  "version": "@PLUGIN_VERSION@",
+  "authors": [
+    "hjmeneses",
+    "Exeldro"
+  ],
+  "name": "device-switcher",
+  "description": "Switch the device of audio and video sources from a dock; OBS 33 port of Exeldro's Device Switcher",
+  "os_arch": "windows-x64, macos, ubuntu-x86_64",
+  "urls": {
+    "repository": "https://github.com/hjmeneses/obs-device-switcher",
+    "website": "https://obsproject.com/forum/resources/device-switcher.1717/",
+    "support": "https://github.com/hjmeneses/obs-device-switcher/issues"
+  },
+  "has_banner": false,
+  "has_icon": false
+}
